@@ -1,0 +1,219 @@
+<html>
+<head>
+    <title>WildLife</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        body {
+            margin: 0;
+            background: linear-gradient(to bottom, gray, lightblue, gray);
+            font-family: Arial, sans-serif;
+            color: white;
+        }
+
+        div.sticky {
+            position: sticky;
+            top: 0;
+            padding: 10px;
+            background-color: olivedrab;
+            border: 2px solid olivedrab;
+            display: flex;
+            align-items: center;
+            z-index: 1000;
+        }
+
+        h1 { margin: 0; }
+        h3 { padding: 20px; margin: 0; cursor: pointer; }
+        h3.t { margin-left: auto; }
+
+        .imge {
+            width: 90%;
+            height: 500px;
+            opacity: 0.5;
+            display: block;
+            margin: 0 auto;
+            border-radius: 10px;
+        }
+
+        .im {
+            width: 340px;
+            height: 330px;
+            background-color: olivedrab;
+            border-radius: 5px;
+            display: inline-block;
+            margin: 15px;
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        /* Hover effect on full project box */
+        .im:hover {
+            transform: scale(1.1);
+            cursor: pointer;
+            box-shadow: 4px 4px 20px black;
+        }
+
+        .center {
+            position: absolute;
+            top: 50%;
+            width: 100%;
+            text-align: center;
+            font-size: 18px;
+            color: white;
+        }
+
+        .ol { margin: 0; margin-left: 40px; padding: 0; }
+        .ol li { margin: 10px 0; font-size: 15px; }
+        .nowrap { white-space: nowrap; }
+
+        a.learn-more:link, a.learn-more:visited {
+            background-color: olivedrab;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 7px;
+        }
+        a.learn-more:hover, a.learn-more:active { background-color: olive; }
+
+        .i {
+            width: 300px;
+            height: 200px;
+            border-radius: 10px;
+            object-fit: cover;
+            box-shadow: 2px 2px 10px black;
+            margin-left: 20px;
+            margin-top: 20px;
+        }
+
+        .h1 {
+            color: white;
+            text-shadow: 1px 1px 2px black, 0 0 25px blue, 0 0 5px red;
+        }
+
+        h3:hover {  
+            font-size: 20px; 
+            background-color: lightblue; 
+            border-radius: 5px; 
+            margin-bottom: 3px; 
+        }
+
+        .container {
+            display: flex;
+            align-items: flex-start;
+            gap: 50px;
+            margin: 20px;
+        }
+
+        .hd { margin-top: 0; margin-left: 140px; }
+
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            justify-content: center;
+            margin: 20px;
+        }
+
+        .gallery video, 
+        .gallery img {
+            width: 350px;
+            height: 220px;
+            border-radius: 10px;
+            box-shadow: 2px 2px 10px black;
+            object-fit: cover;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        /* Hover Effect for gallery pics & videos */
+        .gallery img:hover,
+        .gallery video:hover {
+            transform: scale(1.1);
+            cursor: pointer;
+            box-shadow: 4px 4px 20px black;
+        }
+
+        .ql {
+            white-space: nowrap;  
+            font-size: 26px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="sticky h1">
+        <h1>WildLife</h1>
+        <h3 class="t">Home</h3>
+        <h3>Regions</h3>
+        <h3>Projects</h3>
+        <h3>Gallery</h3>
+    </div>
+
+    <div>
+        <img src="M3.jpeg" class="imge" alt="Wildlife Image">
+    </div> 
+
+    <div class="center">
+        <h1 class="h1">WildLife Conservation Hub</h1>
+        <p>Promoting the protection and preservation of Wildlife and their Inhabitat</p><br>
+        <a href="index.html" class="learn-more">Learn More</a>
+    </div>
+
+    <div class="container">
+        <div class="ol">
+            <h1 class="ql">Quick Links</h1>
+            <ol type="a">
+                <li>About us</li>
+                <li class="nowrap">Conservation Efforts</li>
+                <li>News</li>
+                <li>Volunteer</li>
+            </ol>
+        </div>
+
+        <div class="hd">
+            <h1>Ongoing Projects</h1>
+            <p>Explore our current projects aimed at detecting and studying wildLife</p>
+            <div class="im"><img src="M7.jpeg" class="i"><br><br><br>1. Birds Conservation</div>
+            <div class="im"><img src="M5.jpeg" class="i"><br><br><br>2. Elephant Sanctuary</div>
+            <div class="im"><img src="M9.jpeg" class="i"><br><br><br>3. Reinforest Preservation</div>
+            <div class="im"><img src="M10.jpeg" class="i"><br><br><br>4. Marine Life Protection</div>
+            <div class="im"><img src="M6.jpeg" class="i"><br><br><br>5. Birds Protection</div>
+            <div class="im"><img src="M8.jpeg" class="i"><br><br><br>6. Parrots</div>
+        </div>    
+    </div>
+
+    <!-- Photo Gallery -->
+    <div>
+        <h1 class="h1">Photo Gallery</h1><br>
+        <div class="gallery">
+            <img src="M2.jpeg" alt="Photo1">
+            <img src="M3.jpeg" alt="Photo2">
+            <img src="M4.jpeg" alt="Photo3">
+            <img src="M5.jpeg" alt="Photo4">
+            <img src="M6.jpeg" alt="Photo5">
+            <img src="M7.jpeg" alt="Photo6">
+        </div>
+    </div>
+<br><br>
+    <!-- Video Gallery -->
+    <div>
+        <h1 class="h1">Video Gallery</h1><br>
+        <div class="gallery">
+            <video controls>
+                <source src="V1.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+            <video controls>
+                <source src="V2.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+            <video controls>
+                <source src="V3.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </div><br>
+        <div style="background-color: olivedrab; width: 100%; height: 50px; text-align: center; padding-top: 10px; padding-bottom: 10px;">
+            <h2>© Wildlife | All Rights Reserved</h2>
+        </div>
+    </div>
+</body>
+</html>
